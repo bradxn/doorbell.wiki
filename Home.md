@@ -2,4 +2,4 @@ This is doorbell which is a doorbell.
 
 Doorbell runs on a [BeableBone Black](http://beagleboard.org/BLACK) which is connected to a button, a USB Audio device, and a Russound whole-house audio system. When the button is pressed, the whole-house audio system's configuration is saved, changed to "doorbell mode", an audio file is played, and finally the audio system's configuration is restored.
 
-The module of doorbell that controls the whole-house audio system is called rnet which is also the name of the serial protocol used by the Russound system. The rnet program may be used outside of the doorbell application. [Rnet documentation](rent)
+The module of doorbell that controls the whole-house audio system is called rnet which is also the name of the serial protocol used by the Russound system. The rnet program may be used outside of the doorbell application. [Rnet documentation](rnet)
