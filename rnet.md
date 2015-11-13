@@ -3,6 +3,7 @@ rnet communications with a Resound whole-house audio system.
 Usage: `rnet <port> <command> [<zone>] [<params>]`
 
 Commands:
+```
 * all on
 * all off
 * on <zone>
@@ -13,5 +14,6 @@ Commands:
 * message <message>
 * savestate <file>
 * loadstate <file>
+```
 
 
