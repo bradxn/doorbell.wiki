@@ -21,7 +21,7 @@ If rnet is started with only a port and no command then it will enter "monitor m
 
 State files contain commands that will set the state of one or more audio zones. They are plain text files that look like this:
 
-'''
+```
 zone1
         power: on|off
         source: 1..6
