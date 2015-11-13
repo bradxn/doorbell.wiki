@@ -17,7 +17,7 @@ Commands:
 ```
 If rnet is started with only a port and no command then it will enter "monitor mode" where any events received on  the port will be dumped to stdout.
 
-== State Files
+## State Files
 
 State files contain commands that will set the state of one or more audio zones. They are plain text files that look like this:
 
