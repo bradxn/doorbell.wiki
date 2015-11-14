@@ -4,6 +4,12 @@ Doorbell runs on a [BeableBone Black](http://beagleboard.org/BLACK) which is con
 
 The module of doorbell that controls the whole-house audio system is called rnet which is also the name of the serial protocol used by the Russound system. The rnet program may be used outside of the doorbell application. [Rnet documentation](rent)
 
+# Construction
+
+Here's how to wire this thing:
+
+
+
 # Installation
 
 To make the doorbell program start automatically when the BeagleBone is booted, perform these steps:
