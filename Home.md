@@ -8,6 +8,7 @@ The module of doorbell that controls the whole-house audio system is called rnet
 
 Here's how to wire this thing:
 
+![](/bradxn/doorbell/docs/IMG_5219.jpg)
 
 
 # Installation
