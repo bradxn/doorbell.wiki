@@ -10,6 +10,7 @@ Here's how to wire this thing:
 
 ![](https://raw.githubusercontent.com/bradxn/doorbell/5fed5aca18aee1d74352acb8943f8fee67fc0237/docs/IMG_5219.jpg)
 
+The push button is connected to an input pin on the BeagleBone through a simple low pass filter.
 
 # Installation
 
