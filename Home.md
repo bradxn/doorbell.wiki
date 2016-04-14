@@ -42,4 +42,4 @@ ssdp notify doorbell doorbell:ring
 
 In this case, the NT header is set to doorbell and NTS is set to doorbell:ring.
 
-**NOTE:** I should think more about how I use the NT and NTS headers... According to [GENA](https://tools.ietf.org/html/draft-cohen-gena-client-00) both values are a URI and the NTS header is optional (while the NT header is not). Perhaps I should come up with a scheme like "home:" to use for all of my notification types, and maybe I don't even need to use NTS all the time. The doorbell button could just generate NT: home:doorbell/pressed.
+**NOTE:** I should think more about how I use the NT and NTS headers... According to [GENA](https://tools.ietf.org/html/draft-cohen-gena-client-00) both values are a URI and the NTS header is optional (while the NT header is not). Perhaps I should come up with a scheme like "home:" to use for all of my notification types, and maybe I don't even need to use NTS all the time. The doorbell button could just generate NT: home:ring-doorbell.
