@@ -25,3 +25,20 @@ systemctl daemon-reload
 systemctl start doorbell.service 
 systemctl enable doorbell.service
 ```
+
+# Remote Doorbells
+
+I'm working on a way to activate remote bells. This will use SSDP (actually just the GENA part) to indicate when the button is pressed. A NOTIFY packet is sent by the button detector with an NT header of 'doorbell' and and NTS header of 'doorbell:ring'. The remote ringer is a Raspberry Pi connected to an amplified speaker running a program waiting for that notification. When one is received, a sound file is played.
+
+Ideas:
+
+Without any parameters, the ssdp program will listen for notifications.
+
+Perhaps the ssdp program should accept a configuration file that maps notification type/subtype pairs to programs/scripts to run. Alternatively, it could just run a specific script passing the NT, NTS, and other headers as parameters. This script could be edited to check the notification types and then perform the appropriate action.
+
+The ssdp program is also used to send a notification. To ring the doorbell, this command is used:
+
+ssdp notify doorbell doorbell:ring
+
+In this case, the NT header is set to doorbell and NTS is set to doorbell:ring.
+
