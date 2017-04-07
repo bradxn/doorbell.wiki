@@ -1,3 +1,5 @@
+# Prerequisites
+
 My pi didn't have git and was out of date:
 
 ```
@@ -18,6 +20,8 @@ mkdir projects
 cd projects
 git clone https://github.com/bradxn/doorbell.git
 ```
+
+## To make changes from the Mac:
 
 To get rmate working, on the Mac in a terminal, run:
 ```
