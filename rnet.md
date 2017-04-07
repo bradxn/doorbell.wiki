@@ -1,4 +1,4 @@
-rnet communications with a Resound whole-house audio system.
+rnet communications with a Russound whole-house audio system.
 
 Usage: `rnet <port> <command> [<zone>] [<params>]`
 
