@@ -21,15 +21,23 @@ cd projects
 git clone https://github.com/bradxn/doorbell.git
 ```
 
+## Install rmate on the pi:
+```
+sudo wget -O /usr/local/bin/rmate https://raw.github.com/aurora/rmate/master/rmate
+sudo chmod +x /usr/local/bin/rmate
+```
+
 ## To make changes from the Mac:
 
-To get rmate working, on the Mac in a terminal, run:
+Install an editor or editor extension that supports rmate.
+
+Start the rmate tunnel on the Mac in a terminal:
 ```
 ssh -R 52698:127.0.0.1:52698 pi@192.168.1.6
 ```
-(But change the IP address to match the pi).
+(Change the IP address to match the pi).
 
-On the PI, run:
+Now, on the pi, run:
 ```
-rmate <file-to-edit>
+[sudo] rmate <file-to-edit>
 ```
