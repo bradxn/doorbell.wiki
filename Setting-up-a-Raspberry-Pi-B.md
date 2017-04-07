@@ -1,3 +1,5 @@
+Here's how to set the hostname: http://xmodulo.com/how-to-change-hostname-on-linux.html
+
 # Prerequisites
 
 My pi didn't have git and was out of date:
