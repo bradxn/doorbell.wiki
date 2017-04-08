@@ -38,6 +38,7 @@ Start the rmate tunnel on the Mac in a terminal:
 ssh -R 52698:127.0.0.1:52698 pi@192.168.1.6
 ```
 (Change the IP address to match the pi).
+In VSCode: Press F1 and type Remote: Start server, and press ENTER
 
 Now, on the pi, run:
 ```
