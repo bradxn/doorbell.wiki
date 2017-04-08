@@ -1,7 +1,8 @@
 
-Create a named pipe:
+Create a named pipe (needs to happen each boot):
 ```
 mkfifo /tmp/mceiling
+chmod 666 /tmp/mceiling
 ```
 
 Start mplayer and have it read commands from the named pipe:
