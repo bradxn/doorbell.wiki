@@ -7,9 +7,13 @@ sudo rapi-config
 Use the startup options screen.
 
 Flip the screen:
-`sudo nano /boot/config.txt'
+```
+sudo nano /boot/config.txt
+```
 Add this to the end of the file:
-`lcd_rotate=2`
+```
+lcd_rotate=2
+```
 
 Update everything:
 ```
