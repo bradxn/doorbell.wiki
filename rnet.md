@@ -37,3 +37,7 @@ zone2
 ```
 
 Note: If power is on, then the power line must be first and if it's off, it must be last!
+
+## To Do
+
+I need a cgi that can send commands to rnet. However, cgi is run from the www user and cannot access the serial ports. I should modify the rnet program to accept commands from a pipe (the same way I control mplayer). This should happen when I run rnet with just the port name on the command line. I think all I need to do then is read lines from stdin or a file named on the command line and run those commands.
