@@ -1,7 +1,8 @@
+To just start it:
+
 `DISPLAY=:0 chromium-browser -kiosk http://ceiling.local`
 
-
-Auto Start:
+To Auto Start:
 
 `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart`
 
